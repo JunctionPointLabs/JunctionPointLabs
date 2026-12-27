@@ -1,16 +1,20 @@
-## Hi there 👋
+# [ junction point: labs ]
 
-<!--
-**JunctionPointLabs/JunctionPointLabs** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Where cells become a network.**
 
-Here are some ideas to get you started:
+A personal lab for AI agents, streaming and cloud infrastructure.
+Small parts, wired together until they behave like one system.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Experiments
+
+| Cell | What it does | Status |
+|---|---|---|
+| **Agent** | An AI agent, with Minecraft as its testing ground | 🧪 in the lab |
+| **Replay** | Self-hosted streaming with Jellyfin, music discovery and the MediaLink app | 🔧 building |
+| **Synapse** | Smart home signals that send pulses through the network | 🌱 planned |
+
+## Motto
+
+Built, broken, rebuilt.
+
+→ [junctionpoint.net](https://junctionpoint.net) · [labs.junctionpoint.net](https://labs.junctionpoint.net)
